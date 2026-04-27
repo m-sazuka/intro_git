@@ -4,3 +4,5 @@ a
 変更する。
 
 status
+
+diff
